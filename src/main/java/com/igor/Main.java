@@ -2,7 +2,13 @@ package com.igor;
 
 public class Main{
     public static void main(String[] args){
-        System.out.println("Hello and welcome!");
-        System.out.println("That's a template for Java projects");
+
+        String nome = "Igor";
+        int idade = 15;
+        int novaIdade = idade + 5;
+
+        System.out.println("Seu nome é: " + nome);
+        System.out.println("vc tem " + idade + " anos de idade");
+        System.out.println("vc terá " + novaIdade + " anos de idade daqui a 5 anos");
     }
 }
